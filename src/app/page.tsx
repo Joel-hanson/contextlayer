@@ -32,7 +32,7 @@ export default function LandingPage() {
     "name": "ContextLayer",
     "applicationCategory": "DeveloperApplication",
     "description": "Transform any REST API into Model Context Protocol (MCP) servers that AI assistants like Claude Desktop can use. Web-based configuration, secure authentication, and automatic tool generation.",
-    "url": process.env.NEXT_PUBLIC_URL || "https://contextlayer.tech",
+    "url": process.env.NEXT_PUBLIC_URL || "https://contextlayer.joelhanson.com",
     "operatingSystem": "Web Browser",
     "offers": {
       "@type": "Offer",

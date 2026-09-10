@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL(process.env.NEXT_PUBLIC_URL || 'https://contextlayer.tech'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_URL || 'https://contextlayer.joelhanson.com'),
   alternates: {
     canonical: '/',
   },

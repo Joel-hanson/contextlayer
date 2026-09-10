@@ -23,8 +23,8 @@ export const schemas = {
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "ContextLayer",
-        "url": process.env.NEXT_PUBLIC_URL || "https://contextlayer.tech",
-        "logo": `${process.env.NEXT_PUBLIC_URL || "https://contextlayer.tech"}/logo.png`,
+        "url": process.env.NEXT_PUBLIC_URL || "https://contextlayer.joelhanson.com",
+        "logo": `${process.env.NEXT_PUBLIC_URL || "https://contextlayer.joelhanson.com"}/logo.png`,
         "description": "Transform any REST API into Model Context Protocol (MCP) servers that AI assistants can use.",
         "foundingDate": "2024",
         "sameAs": [
@@ -38,7 +38,7 @@ export const schemas = {
         "name": "ContextLayer",
         "applicationCategory": "DeveloperApplication",
         "description": "Transform any REST API into Model Context Protocol (MCP) servers that AI assistants like Claude Desktop can use. Web-based configuration, secure authentication, and automatic tool generation.",
-        "url": process.env.NEXT_PUBLIC_URL || "https://contextlayer.tech",
+        "url": process.env.NEXT_PUBLIC_URL || "https://contextlayer.joelhanson.com",
         "operatingSystem": "Web Browser",
         "offers": {
             "@type": "Offer",
@@ -86,7 +86,7 @@ export const schemas = {
             "name": "ContextLayer",
             "logo": {
                 "@type": "ImageObject",
-                "url": `${process.env.NEXT_PUBLIC_URL || "https://contextlayer.tech"}/logo.png`
+                "url": `${process.env.NEXT_PUBLIC_URL || "https://contextlayer.joelhanson.com"}/logo.png`
             }
         },
         "datePublished": datePublished || new Date().toISOString(),

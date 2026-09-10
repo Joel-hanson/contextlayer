@@ -12,7 +12,7 @@ export interface SEOConfig {
 }
 
 export function generateSEOMetadata(config: SEOConfig): Metadata {
-    const baseUrl = process.env.NEXT_PUBLIC_URL || 'https://contextlayer.tech';
+    const baseUrl = process.env.NEXT_PUBLIC_URL || 'https://contextlayer.joelhanson.com';
 
     return {
         title: config.title,

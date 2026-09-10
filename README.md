@@ -411,8 +411,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Links
 
-- **Website**: [https://contextlayer.tech](https://contextlayer.tech)
-- **Documentation**: [https://docs.contextlayer.tech](https://docs.contextlayer.tech)
+- **Website**: [https://contextlayer.joelhanson.com](https://contextlayer.joelhanson.com)
+- **Documentation**: [https://docs.contextlayer.joelhanson.com](https://docs.contextlayer.joelhanson.com)
 - **Twitter**: [@contextlayer](https://twitter.com/contextlayer)
 
 ---

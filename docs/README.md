@@ -56,7 +56,7 @@ Need assistance? Here's how to get help:
 1. **📚 Check Documentation** - Search this documentation first
 2. **🐛 Report Issues** - [GitHub Issues](https://github.com/Joel-hanson/contextlayer/issues)
 3. **💬 Discussions** - [GitHub Discussions](https://github.com/Joel-hanson/contextlayer/discussions)
-4. **📧 Email Support** - support@contextlayer.tech
+4. **📧 Email Support** - support@contextlayer.joelhanson.com
 
 ## 🤝 Contributing to Documentation
 
